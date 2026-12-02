@@ -1,5 +1,11 @@
 # Meadow Ring GP
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/kidkid/makefun-racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/kidkid/makefun-racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+An entry for the [best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000) on make.fun.
+
 A complete, original 2D top-down racing game: six cars, three laps around a winding
 meadow circuit, played offline in a desktop browser from static files. No libraries, no
 network requests, no images — every pixel is drawn on canvas.
